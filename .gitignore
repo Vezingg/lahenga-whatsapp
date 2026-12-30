@@ -1,0 +1,13 @@
+.env
+commands.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.DS_Store
+data/
+logs/
+chat_history/
+.claude/
+.cursor/
